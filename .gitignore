@@ -1,0 +1,18 @@
+# Confidential or restricted data: never commit
+*.dta
+dataset_umkmjatim*.xlsx
+Indonesia-2023-full-data*
+EAC_Pipeline_Terpadu/
+checkpoint/
+hasil/
+
+# Executed notebooks and private result workbooks
+*_sudah_dijalankan.ipynb
+*executed*.ipynb
+Hasil_UMKM.xlsx
+Hasil_ISES.xlsx
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
